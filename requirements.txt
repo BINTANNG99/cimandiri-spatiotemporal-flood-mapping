@@ -1,0 +1,9 @@
+earthengine-api
+geemap
+geopandas
+matplotlib
+numpy
+pycrs
+rasterio
+scikit-image
+seaborn
