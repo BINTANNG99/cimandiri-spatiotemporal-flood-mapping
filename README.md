@@ -116,3 +116,10 @@ Update `/content/drive/MyDrive/DATA_PERCOBAAN/` if the input data is stored in a
 - Permanent-water-masked flood map.
 - Flood-area estimate in hectares.
 - GeoTIFF flood-mapping output.
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/cimandiri-flood-analysis`](https://github.com/BINTANNG99/cimandiri-spatiotemporal-flood-mapping/tree/merged/cimandiri-flood-analysis), formerly `BINTANNG99/cimandiri-flood-analysis`
+- [`merged/monitoring-banjir-sukabumi`](https://github.com/BINTANNG99/cimandiri-spatiotemporal-flood-mapping/tree/merged/monitoring-banjir-sukabumi), formerly `BINTANNG99/monitoring-banjir-sukabumi`
